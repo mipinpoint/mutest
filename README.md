@@ -1,4 +1,4 @@
-# dirk
+# Gisto
 
 It is a known fact that 3D models can be represented as relatively small neural networks (e.g. via [NeRF](https://arxiv.org/abs/2003.08934)). But why limit the fun to just neural networks? Other function approximators are also great at overfitting a small, special-purpose dataset like a single 3D model.
 
